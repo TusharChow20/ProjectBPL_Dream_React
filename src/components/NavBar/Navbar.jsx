@@ -2,7 +2,7 @@ import React from "react";
 import navImg from "../../assets/logo.png";
 const Navbar = () => {
   return (
-    <div className="navbar bg-base-100 shadow-sm md:px-20 mt-4">
+    <div className="navbar sticky top-0 z-30  bg-base-100 shadow-sm md:px-20 mt-4 ">
       {/* Left Section (Logo) */}
       <div className="flex-1">
         <img src={navImg} alt="logo" />
@@ -25,6 +25,12 @@ const Navbar = () => {
                   </li>
                   <li>
                     <a>Fixture</a>
+                  </li>
+                  <li>
+                    <h1>Teams</h1>
+                  </li>
+                  <li>
+                    <a>Schedules</a>
                   </li>
                 </ul>
               </details>
