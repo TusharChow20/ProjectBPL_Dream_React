@@ -7,7 +7,7 @@
     "rating": 9.6,
     "batting-style": "Left-hand bat",
     "bowling-style": "Left-arm orthodox",
-    "price": "$1,500,000"
+    "price": 1500000
   },
   {
     "image": "https://i.ibb.co.com/FbkTTWJW/223989-6.jpg",
@@ -17,7 +17,7 @@
     "rating": 9.2,
     "batting-style": "Left-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$1,000,000"
+    "price": 1000000
   },
   {
     "image": "https://i.ibb.co.com/4wNCVN4D/image-48342-1646396593.jpg",
@@ -27,7 +27,7 @@
     "rating": 9.1,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$1,200,000"
+    "price": 1200000
   },
   {
     "image": "https://i.ibb.co.com/MxD734FP/mahmudullah-1200.webp",
@@ -37,7 +37,7 @@
     "rating": 8.9,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$950,000"
+    "price": 950000
   },
   {
     "image": "https://i.ibb.co.com/FbkTTWJW/223989-6.jpg",
@@ -47,7 +47,7 @@
     "rating": 9.0,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm medium-fast",
-    "price": "$900,000"
+    "price": 900000
   },
   {
     "image": "https://i.ibb.co.com/6cmkn4fL/383539.webp",
@@ -57,7 +57,7 @@
     "rating": 9.3,
     "batting-style": "Left-hand bat",
     "bowling-style": "Left-arm fast-medium",
-    "price": "$1,100,000"
+    "price": 1100000
   },
   {
     "image": "https://i.ibb.co.com/xSwLWdtr/252917.jpg",
@@ -67,7 +67,7 @@
     "rating": 9.0,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm fast",
-    "price": "$950,000"
+    "price": 950000
   },
   {
     "image": "https://i.ibb.co.com/JW35W5wS/images.jpg",
@@ -77,7 +77,7 @@
     "rating": 9.1,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$1,050,000"
+    "price": 1050000
   },
   {
     "image": "https://i.ibb.co.com/svHvCK5S/soumya-sarkar-set-to-miss-the-third-t20i-against-west-indies.webp",
@@ -87,7 +87,7 @@
     "rating": 8.7,
     "batting-style": "Left-hand bat",
     "bowling-style": "Right-arm medium-fast",
-    "price": "$850,000"
+    "price": 850000
   },
   {
     "image": "https://i.ibb.co.com/4ZLjGw91/372729.webp",
@@ -97,7 +97,7 @@
     "rating": 8.8,
     "batting-style": "Left-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$870,000"
+    "price": 870000
   },
   {
     "image": "https://i.ibb.co.com/HT1Jrd5y/366560-6.webp",
@@ -107,7 +107,7 @@
     "rating": 9.0,
     "batting-style": "Left-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$980,000"
+    "price": 980000
   },
   {
     "image": "https://i.ibb.co.com/rKBBs7m2/images-1.jpg",
@@ -117,7 +117,7 @@
     "rating": 8.5,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$750,000"
+    "price": 750000
   },
   {
     "image": "https://i.ibb.co.com/GQB6MwPr/Mehidy-Hasan-Miraz-3.webp",
@@ -127,7 +127,7 @@
     "rating": 9.1,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$1,000,000"
+    "price": 1000000
   },
   {
     "image": "https://i.ibb.co.com/Ps4wMdcD/l2qmqbh8-mominul-haque-afp-625x300-31-May-22.webp",
@@ -137,7 +137,7 @@
     "rating": 8.6,
     "batting-style": "Left-hand bat",
     "bowling-style": "Right-arm off break",
-    "price": "$800,000"
+    "price": 800000
   },
   {
     "image": "https://i.ibb.co.com/JXvmhtt/cric-150114-COM-CRICKET-RUBEL-20150114.webp",
@@ -147,6 +147,6 @@
     "rating": 8.7,
     "batting-style": "Right-hand bat",
     "bowling-style": "Right-arm fast",
-    "price": "$820,000"
+    "price": 820000
   }
 ]

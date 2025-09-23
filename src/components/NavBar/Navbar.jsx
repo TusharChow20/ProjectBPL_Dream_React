@@ -1,8 +1,8 @@
 import React from "react";
 import navImg from "../../assets/logo.png";
-const Navbar = () => {
+const Navbar = ({ availableBalance }) => {
   return (
-    <div className="navbar sticky top-0 z-30  bg-base-100 shadow-sm md:px-20 mt-4 ">
+    <div className="navbar sticky top-0 z-30  bg-base-100 shadow-sm md:px-20 mt-4 md:text-2xl">
       {/* Left Section (Logo) */}
       <div className="flex-1">
         <img src={navImg} alt="logo" />
@@ -14,7 +14,7 @@ const Navbar = () => {
         <div class="flex-none md:hidden">
           <ul class="menu menu-horizontal px-1 items-center gap-1.5">
             <li>
-              <button className="btn">0 Coins</button>
+              <button className="btn text-xl">{availableBalance} Coins</button>
             </li>
             <li>
               <details>
@@ -44,7 +44,7 @@ const Navbar = () => {
           <h3>Fixture</h3>
           <h3>Teams</h3>
           <h3>Schedules</h3>
-          <button className="btn">0 Coins</button>
+          <button className="btn text-2xl">{availableBalance} Coins</button>
         </div>
       </div>
     </div>
