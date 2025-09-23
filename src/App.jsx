@@ -14,7 +14,7 @@ function App() {
     <>
       <Navbar></Navbar>
       <Suspense
-        fallback={<span class="loading loading-bars loading-xs"></span>}
+        fallback={<span className="loading loading-bars loading-xs"></span>}
       >
         <AvailablePlayers playerPromise={playerPromise}></AvailablePlayers>
       </Suspense>
