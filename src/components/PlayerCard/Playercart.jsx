@@ -1,17 +1,30 @@
 import React, { useState } from "react";
 import { FaUserAlt } from "react-icons/fa";
 import { FaRegFlag } from "react-icons/fa";
+import { toast } from "react-toastify";
 
-const Playercart = ({ player, setavailableBalance, availableBalance }) => {
+const Playercart = ({
+  player,
+  setavailableBalance,
+  availableBalance,
+  selectedPlayer,
+  setSelectedPlayer,
+}) => {
   const [selected, setSelected] = useState(false);
+  //   const selectedPlayerNew = [selectedPlayer]
 
   const handleMoneyError = (player) => {
     if (availableBalance < player.price) {
-      alert("Insuffiecient Balance");
+      toast("Insuffiecient Balance");
+      return;
+    }
+    if (selectedPlayer.length === 6) {
+      toast("You Have Selected 6 Players");
       return;
     }
     setSelected(true);
     setavailableBalance(availableBalance - player.price);
+    setSelectedPlayer([...selectedPlayer, player]);
   };
 
   return (
@@ -20,19 +33,21 @@ const Playercart = ({ player, setavailableBalance, availableBalance }) => {
         <img
           className="w-full h-50 md:h-60 lg:h-100 object-cover rounded-2xl"
           src={player.image}
-          alt="Shoes"
+          alt="Player Image"
         />
       </figure>
       <h1 className="flex gap-2 font-bold mt-4 px-5 items-center">
         <FaUserAlt /> <span className="text-2xl ">{player["player-name"]}</span>
       </h1>
       <div className="card-body space-y-3 text-xl">
-        <div className="flex justify-between border-b-[1px]">
+        <div className="md:flex justify-between border-b-[1px]">
           <div className="flex gap-2 items-center">
             <FaRegFlag />
             <h3>{player["player-country"]}</h3>
           </div>
-          <button className="btn text-xl">{player["playing-role"]}</button>
+          <button className="btn text-xl mt-5 md:mt-0">
+            {player["playing-role"]}
+          </button>
         </div>
         <div className="flex justify-between">
           <span className="text-xl font-bold ">Ratings</span>

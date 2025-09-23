@@ -11,8 +11,8 @@ const Navbar = ({ availableBalance }) => {
       {/* Right Section */}
       <div className="flex-none ">
         {/* 🔹 Mobile Menu (3-dot / hamburger) */}
-        <div class="flex-none md:hidden">
-          <ul class="menu menu-horizontal px-1 items-center gap-1.5">
+        <div className="flex-none md:hidden">
+          <ul className="menu menu-horizontal px-1 items-center gap-1.5">
             <li>
               <button className="btn text-xl">{availableBalance} Coins</button>
             </li>
