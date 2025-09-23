@@ -42,7 +42,7 @@ Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/cr
 
 ## 🌐 Live link
 
-👉
+👉http://projectbpl_dream.surge.sh/
 
 ---
 
